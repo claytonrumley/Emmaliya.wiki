@@ -17,7 +17,7 @@
       * XmlResult
    * Utilities
       * Extensions
-   * [Emmaliya.Web](Emmaliya_Web_Namespace)
+   * [Emmaliya.Web](Emmaliya.Web-Namespace)
       * AddScriptAttribute
       * Application
       * AsyncHelper
