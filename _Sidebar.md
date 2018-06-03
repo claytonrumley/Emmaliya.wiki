@@ -39,6 +39,7 @@
    * AccessAttribute
 
 # Client-Side API
+## JavaScript
 * emmaliya
   * async
   * currentApplication
@@ -52,7 +53,7 @@
 
 ***
 
-# HTML Attributes
+## HTML Attributes
 * data-emma-source
 
-# CSS Classes
+## CSS Classes
