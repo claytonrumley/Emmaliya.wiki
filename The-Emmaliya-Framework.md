@@ -18,3 +18,5 @@ Since most of your queries will be written using straight SQL, the only value in
 ## AJAX out-of-the-box
 Nobody uses PostBack any more, and having to roll your own method of wiring up AJAX calls is time consuming. Emmaliya comes with AJAX support for any element that has the `data-emma-source` attribute set.
 
+## Security everywhere
+The [AccessAttribute](Emmaliya.AccessAttribute) class can be applied to any endpoint (pages or route handlers), AsyncMethod, Table, or Column, and the framework ensures that only users with the right permissions will even be aware they exist, let alone be allowed to invoke them.
