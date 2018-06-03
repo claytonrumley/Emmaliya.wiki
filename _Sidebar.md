@@ -11,10 +11,10 @@
 # Server-side documentation
 
 * [Emmaliya](Emmaliya_Namespace)
-   * [Emmaliya.Database](Emmaliya_Database_Namespace)
-      * Sql
-         * DatabaseQuery
-         * Table
+   * [Database](Emmaliya.Database_Namespace)
+      * [Sql](Emmaliya.Database.Sql_Namespace)
+         * [DatabaseQuery](Emmaliya.Database.Sql.DatabaseQuery_Class)
+         * [Table](Emmaliya.Database.Sql.Table_Class)
       * IDatabaseQuery
       * ITable
       * TableAttribute
