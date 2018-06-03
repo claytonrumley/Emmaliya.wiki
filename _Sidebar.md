@@ -2,7 +2,11 @@
 
 [Overview](Emmaliya-Framework-Overview)
 
-# Examples
+# Getting Started
+* Adding Emmaliya to your project
+* Setting up your application
+* Adding a route
+* Adding an AsyncMethod
 
 # Documentation
 
