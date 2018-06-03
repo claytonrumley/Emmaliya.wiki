@@ -8,7 +8,7 @@
 * Adding a route
 * Adding an AsyncMethod
 
-# Documentation
+# Server-side documentation
 
 * [Emmaliya](Emmaliya_Namespace)
    * [Emmaliya.Database](Emmaliya_Database_Namespace)
@@ -37,3 +37,22 @@
       * RouteAttribute
       * RouteHandler
    * AccessAttribute
+
+# Client-Side API
+* emmaliya
+  * async
+  * currentApplication
+  * currentPage
+  * currentUser
+  * fn
+     * alert
+     * confirm
+     * invokeAsync
+  * initialize
+
+***
+
+# HTML Attributes
+* data-emma-source
+
+# CSS Classes
