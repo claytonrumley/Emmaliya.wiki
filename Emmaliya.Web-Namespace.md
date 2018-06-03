@@ -4,15 +4,12 @@ The `Emmaliya.Web` namespace is the namespace for all web application-specific c
 
 ## Classes
 
-<table class="table table-sm">
-<tbody>
-<tr>
-<td><i class="far fa-user"></i></td>
-<td>AddScriptAttribute</td>
-<td>Allows developers to easily have cache-busting references to script files included with their pages.</td>
-</tr>
-</tbody>
-</table>
+Class | Description
+:-----|:-----------|
+[AddScriptAttribute](Emmaliya_Web_AddScriptAttribute) | Allows developers to easily have cache-busting references to script files included with their pages.
+[Application](Emmaliya_Web_Application) | The base class (inheriting from IHttpApplication) that Emmaliya framework web applications inherit from.
+
+
 
 * AddScriptAttribute class - Allows developers to easily have cache-busting references to script files included with their pages.
 * Application class - The base class (inheriting from IHttpApplication) that Emmaliya framework web applications inherit from.
