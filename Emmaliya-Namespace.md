@@ -10,6 +10,6 @@ Class | Description
 
 Namespace | Description
 :---------|:-----------|
-[Database](Emmaliya.Database) | The namespace for all database-related functionality.
-[Utilities](Emmaliya.Utilities) | The namespace for all utility methods and object extensions.
-[Web](Emmaliya.Web) | The namespace for all web application-related classes and interfaces.
+[Database](Emmaliya.Database-Namespace) | The namespace for all database-related functionality.
+[Utilities](Emmaliya.Utilities-Namespace) | The namespace for all utility methods and object extensions.
+[Web](Emmaliya.Web-Namespace) | The namespace for all web application-related classes and interfaces.
