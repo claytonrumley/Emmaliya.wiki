@@ -1,0 +1,1 @@
+The Bootstrap4 plugin provides a client-side library that provides some rapid client-side object generation based on the presence of CSS classes and HTML5 data-xxxx attributes.
