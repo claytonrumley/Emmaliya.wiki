@@ -3,7 +3,7 @@
 [Overview](The-Emmaliya-Framework)
 
 # Getting Started
-* Adding Emmaliya to your project
+* [Adding Emmaliya to your project](Adding-Emmaliya-to-your-project)
 * Setting up your application
 * Adding a route
 * Adding an AsyncMethod
