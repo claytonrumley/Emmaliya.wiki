@@ -58,7 +58,8 @@
 
 ## Plugins
 
-* [Available Plugins](Available-Plugins)
+* [Available plugins](Available-Plugins)
+* [Activating plugins](Activating-plugins)
 * [Build your own plugin](Build-your-own-plugin)
 
 ### Bootstrap4 Plugin
