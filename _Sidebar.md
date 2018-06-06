@@ -15,7 +15,7 @@
       * [Sql](Emmaliya.Database.Sql-Namespace)
          * [DatabaseQuery](Emmaliya.Database.Sql.DatabaseQuery-Class)
          * [Table](Emmaliya.Database.Sql.Table-Class)
-      * IDatabaseQuery
+      * [IDatabaseQuery](Emmaliya.Database.IDatabaseQuery-Interface)
       * ITable
       * TableAttribute
       * XmlResult
