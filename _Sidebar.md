@@ -56,4 +56,13 @@
 ## HTML Attributes
 * data-emma-source
 
-## CSS Classes
+## Plugins
+
+* [Available Plugins](Available-Plugins)
+* [Build your own plugin](Build-your-own-plugin)
+
+### Bootstrap4 Plugin
+
+* .emma-autolayout
+* .emma-panel
+* .emma-popup
