@@ -1,3 +1,5 @@
+A powerful wrapper class for Sql Server database querying
+
 ## Properties
 
 Property  | Description
