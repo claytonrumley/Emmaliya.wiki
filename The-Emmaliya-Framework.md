@@ -7,6 +7,9 @@ The philosophy of Emmaliya is simple: take the stuff that makes sense from the b
 ## Endpoints are the logical unit of development
 Endpoints in Emmaliya are defined as resources accessible by a single URL (typically pages, or [RouteHandlers](Emmaliya.Web.RouteHandler)).
 
+## Obvious over opaque
+Under construction.
+
 ## SQL is good
 As a single developer on most projects, one of the most annoying philosophies I've come across is that SQL can only exist in stored procedures. Not only is this a whole extra step in terms of development, it heavily limits your ability to construct dynamic SQL (and _yes_, there are times when you _need_ to dynamically construct it).
 
